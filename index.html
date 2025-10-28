@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>戦後日本の政治の流れ：概要とタイムライン</title>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Colors: #EBD7CC (Light BG), #CF9E95 (Accent/Line), #6E6866 (Text/Strong), #EFEFEF (Card BG) */
+        
+        /* Inter Font Fallback and Base Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #EBD7CC; /* 全体の背景色 */
+        }
+        /* Custom timeline line */
+        .timeline-container {
+            position: relative;
+            padding-left: 20px;
+        }
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: #CF9E95; /* タイムラインの線 */
+            border-radius: 2px;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-left: 2rem;
+        }
+        .timeline-dot {
+            position: absolute;
+            left: -8px;
+            top: 4px;
+            width: 20px;
+            height: 20px;
+            background-color: #CF9E95; /* ドットの背景色 (アクセント) */
+            border: 4px solid #EFEFEF; /* カード背景色に近い白枠 */
+            border-radius: 50%;
+            z-index: 10;
+        }
+        /* Specific colors for different eras/themes */
+        .dot-yoshida, .dot-55, .dot-hatoyama, .dot-kishi, .dot-sato, .dot-politics { 
+            background-color: #CF9E95;
+        }
+        /* Quiz Answer Input Style */
+        .quiz-input {
+            border: 1px solid #CF9E95;
+            padding: 4px 8px;
+            border-radius: 4px;
+            width: 150px;
+            font-weight: 600;
+            color: #6E6866;
+            transition: border-color 0.2s;
+        }
+        .quiz-input:focus {
+            outline: none;
+            border-color: #990000;
+            box-shadow: 0 0 0 2px rgba(207, 158, 149, 0.5); /* CF9E95 の半透明 */
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- Header -->
+        <header class="text-center py-6 mb-8 bg-[#EFEFEF] rounded-xl shadow-lg">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-[#6E6866]">
+                📚 戦後日本の政治史
+            </h1>
+            <p class="text-lg text-gray-600 mt-2">
+                内閣ごとの概要と出来事の時系列表示
+            </p>
+        </header>
+        
+        <!-- 概要セクション (元の文章の内容を内閣ごとに要約) -->
+        <section class="mb-12 p-6 bg-[#EFEFEF] rounded-xl shadow-lg">
+            <h2 class="text-2xl font-bold text-[#6E6866] mb-6 border-b pb-2 border-gray-300">内閣ごとの主要な動き（概要）</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- カード1: 吉田茂内閣 -->
+                <div class="p-4 rounded-xl bg-[#EBD7CC] border border-[#CF9E95] shadow-sm">
+                    <h3 class="font-bold text-lg text-[#6E6866]">1. 吉田茂内閣 (独立後〜1954年)</h3>
+                    <ul class="list-disc list-inside text-sm text-gray-700 mt-2 space-y-1 pl-4">
+                        <li>**治安対策:** <span class="text-[#990000] font-extrabold">血のメーデー事件</span>を機に、**<span class="text-[#990000] font-extrabold">破壊活動防止法</span>**（1952年）を制定。</li>
+                        <li>**再軍備:** **<span class="text-[#990000] font-extrabold">MSA協定</span>**を締結し、アメリカの援助のもとで**<span class="text-[#990000] font-extrabold">自衛隊</span>**（1954年）を発足。</li>
+                        <li>**反発:** 革新勢力は<span class="text-[#990000] font-extrabold">第五福竜丸事件</span>、<span class="text-[#990000] font-extrabold">内灘事件</span>、<span class="text-[#990000] font-extrabold">砂川事件</span>など米軍基地反対闘争を展開。</li>
+                    </ul>
+                </div>
+                
+                <!-- カード2: 55年体制の成立と鳩山内閣 -->
+                <div class="p-4 rounded-xl bg-[#EBD7CC] border border-[#CF9E95] shadow-sm">
+                    <h3 class="font-bold text-lg text-[#6E6866]">2. 55年体制の成立と鳩山内閣</h3>
+                    <ul class="list-disc list-inside text-sm text-gray-700 mt-2 space-y-1 pl-4">
+                        <li>**政権交代:** <span class="text-[#990000] font-extrabold">鳩山一郎</span>が<span class="text-[#990000] font-extrabold">日本民主党</span>を結成し、<span class="text-[#990000] font-extrabold">吉田茂</span>退陣後（1954年末）内閣を成立。</li>
+                        <li>**体制確立 (1955年):** 日本社会党再統一に対抗し、日本民主党と自由党が合同して**<span class="text-[#990000] font-extrabold">自由民主党</span>**を結成。**<span class="text-[#990000] font-extrabold">保守一党優位体制（55年体制）</span>**が確立。</li>
+                        <li>**国際:** 鳩山内閣は<span class="text-[#990000] font-extrabold">日ソ共同宣言</span>調印（1956年）により国交正常化を実現し、同年**<span class="text-[#990000] font-extrabold">国際連合</span>へ加盟**。</li>
+                    </ul>
+                </div>
+                
+                <!-- カード3: 岸・池田内閣 -->
+                <div class="p-4 rounded-xl bg-[#EBD7CC] border border-[#CF9E95] shadow-sm">
+                    <h3 class="font-bold text-lg text-[#6E6866]">3. 岸・池田内閣</h3>
+                    <ul class="list-disc list-inside text-sm text-gray-700 mt-2 space-y-1 pl-4">
+                        <li>**岸内閣 (1960年):** 安保条約改定をめざし、**<span class="text-[#990000] font-extrabold">新安保条約</span>**（<span class="text-[#990000] font-extrabold">日米相互協力及び安全保障条約</span>）を調印。国内で激しい**<span class="text-[#990000] font-extrabold">安保闘争</span>**が発生。</li>
+                        <li>**池田内閣:** 「寛容と忍耐」を唱え、革新勢力との対立を避け、経済成長に注力する姿勢を示した。</li>
+                    </ul>
+                </div>
+                
+                <!-- カード4: 佐藤栄作内閣 -->
+                <div class="p-4 rounded-xl bg-[#EBD7CC] border border-[#CF9E95] shadow-sm">
+                    <h3 class="font-bold text-lg text-[#6E6866]">4. 佐藤栄作内閣（沖縄返還の実現）</h3>
+                    <ul class="list-disc list-inside text-sm text-gray-700 mt-2 space-y-1 pl-4">
+                        <li>**外交:** **<span class="text-[#990000] font-extrabold">日韓基本条約</span>**を締結（1965年）し、韓国との国交を正常化。</li>
+                        <li>**核政策:** 「持たず、つくらず、持ち込ませず」の**<span class="text-[#990000] font-extrabold">非核三原則</span>**を掲げる。</li>
+                        <li>**領土返還:** 小笠原諸島返還（1968年）、核抜き・本土並みの**<span class="text-[#990000] font-extrabold">沖縄返還</span>**に合意（1969年）、返還実現（1972年）。</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <p class="text-xs text-gray-500 mt-4 text-right">※1960~70年代にかけては、民主社会党、公明党の結成など多党化が進んだ。</p>
+        </section>
+        <!-- /概要セクション -->
+
+        <h2 class="text-2xl font-bold text-[#6E6866] text-center mt-10 mb-6">時系列イベントリスト</h2>
+        
+        <!-- Main Content Timeline -->
+        <div class="timeline-container pl-6 sm:pl-10">
+
+            <!-- 1952 -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-yoshida"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1952年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">破壊活動防止法</span>制定</h3>
+                    <p class="text-gray-600 text-sm"><span class="text-[#990000] font-extrabold">血のメーデー事件</span>をきっかけとして、<span class="text-[#990000] font-extrabold">吉田茂</span>内閣が制定。</p>
+                </div>
+            </div>
+
+            <!-- 1954 (MSA, 自衛隊) -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-yoshida"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1954年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">MSA協定</span>締結と<span class="text-[#990000] font-extrabold">自衛隊</span>発足</h3>
+                    <p class="text-gray-600 text-sm">アメリカの援助のもとで**<span class="text-[#990000] font-extrabold">MSA協定</span>**が締結され、**<span class="text-[#990000] font-extrabold">自衛隊</span>**が発足。</p>
+                </div>
+            </div>
+            
+            <!-- 1954 (第五福竜丸事件) -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-politics"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1954年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">第五福竜丸事件</span>と反基地運動</h3>
+                    <p class="text-gray-600 text-sm">被爆事件や、<span class="text-[#990000] font-extrabold">内灘・砂川事件</span>など米軍基地反対闘争が組織された。</p>
+                </div>
+            </div>
+
+            <!-- 1954 (政界再編) -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-55"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1954年（末）</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">鳩山一郎</span>内閣の成立</h3>
+                    <p class="text-gray-600 text-sm"><span class="text-[#990000] font-extrabold">鳩山一郎</span>が<span class="text-[#990000] font-extrabold">日本民主党</span>を結成し、<span class="text-[#990000] font-extrabold">吉田茂</span>退陣後に内閣が成立。</p>
+                </div>
+            </div>
+
+            <!-- 1955 (55年体制成立) -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-55"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1955年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">自由民主党</span>結成（<span class="text-[#990000] font-extrabold">55年体制</span>の確立）</h3>
+                    <p class="text-gray-600 text-sm">日本社会党の再統一に対抗し、日本民主党と自由党が合同して**<span class="text-[#990000] font-extrabold">自由民主党</span>**を結成。保守一党優位の体制が確立した。</p>
+                </div>
+            </div>
+            
+            <!-- 1955 (原水禁) -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-politics"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1955年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]">原水爆禁止世界大会開催</h3>
+                    <p class="text-gray-600 text-sm"><span class="text-[#990000] font-extrabold">第五福竜丸事件</span>を契機に広島で開催。</p>
+                </div>
+            </div>
+
+
+            <!-- 1956 -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-hatoyama"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1956年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">日ソ共同宣言</span>調印と<span class="text-[#990000] font-extrabold">国連加盟</span></h3>
+                    <p class="text-gray-600 text-sm"><span class="text-[#990000] font-extrabold">鳩山一郎</span>内閣が<span class="text-[#990000] font-extrabold">日ソ共同宣言</span>を調印し国交正常化。ソ連の支持を得て、**<span class="text-[#990000] font-extrabold">国際連合</span>への加盟**が実現。</p>
+                </div>
+            </div>
+            
+            <!-- 1960 -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-kishi"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1960年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">新安保条約</span>調印と<span class="text-[#990000] font-extrabold">安保闘争</span></h3>
+                    <p class="text-gray-600 text-sm"><span class="text-[#990000] font-extrabold">岸信介</span>内閣が**<span class="text-[#990000] font-extrabold">日米相互協力及び安全保障条約（新安保条約）</span>**を調印。国内で激しい**<span class="text-[#990000] font-extrabold">安保闘争</span>**が起こった。</p>
+                </div>
+            </div>
+
+            <!-- 池田内閣のスタンス (時期は1960年以降だが個別の出来事なし) -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-politics"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1960年代初頭</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">池田勇人</span>内閣</h3>
+                    <p class="text-gray-600 text-sm">「寛容と忍耐」を唱え、革新勢力との対立を避けた。</p>
+                </div>
+            </div>
+
+            <!-- 1965 -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-sato"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1965年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">日韓基本条約</span>締結</h3>
+                    <p class="text-gray-600 text-sm"><span class="text-[#990000] font-extrabold">佐藤栄作</span>内閣が、ベトナム戦争が激化する中で韓国との国交を正常化した。</p>
+                </div>
+            </div>
+
+            <!-- 1968 -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-sato"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1968年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]">小笠原諸島の返還</h3>
+                    <p class="text-gray-600 text-sm"><span class="text-[#990000] font-extrabold">佐藤内閣</span>による領土返還の実現。</p>
+                </div>
+            </div>
+            
+            <!-- 1969 -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-sato"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1969年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">沖縄返還</span>の合意</h3>
+                    <p class="text-gray-600 text-sm">ニクソン大統領との会談で、核抜き・本土並みの<span class="text-[#990000] font-extrabold">沖縄返還</span>に合意。</p>
+                </div>
+            </div>
+            
+            <!-- 1972 -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-sato"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1972年</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]"><span class="text-[#990000] font-extrabold">沖縄返還</span>の実現</h3>
+                    <p class="text-gray-600 text-sm"><span class="text-[#990000] font-extrabold">沖縄返還</span>協定によって沖縄が返還された。</p>
+                </div>
+            </div>
+
+            <!-- 1960~70年代 -->
+            <div class="timeline-item">
+                <div class="timeline-dot dot-politics"></div>
+                <div class="bg-[#EFEFEF] p-4 rounded-xl shadow-md border-l-4 border-[#CF9E95]">
+                    <p class="text-sm font-semibold text-gray-500">1960~70年代</p>
+                    <h3 class="text-lg font-bold text-[#6E6866]">政党の多党化</h3>
+                    <p class="text-gray-600 text-sm">社会党からの民主社会党分裂、公明党結成、日本共産党の議席増加など政党の多様化が進んだ。</p>
+                </div>
+            </div>
+
+            <!-- Timeline End Marker -->
+             <div class="timeline-item">
+                <div class="timeline-dot dot-politics bg-[#CF9E95] !w-6 !h-6 !-left-[10px] !-top-1 border-[#EFEFEF]"></div>
+            </div>
+        </div>
+        <!-- /Main Content Timeline -->
+
+        <!-- 理解度チェックセクション -->
+        <section id="quiz-section" class="mt-12 mb-8 p-6 bg-[#EFEFEF] rounded-xl shadow-lg">
+            <h2 class="text-2xl font-bold text-[#6E6866] mb-6 border-b pb-2 border-gray-300">理解度チェック：穴埋め問題</h2>
+            <div id="quiz-list" class="space-y-6">
+                <!-- クイズはJavaScriptによってここに生成される -->
+            </div>
+            <div class="mt-8 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                <button onclick="checkAnswers()" class="flex-grow bg-[#CF9E95] hover:bg-[#990000] text-white font-bold py-2 px-4 rounded-lg transition duration-200 shadow-md">
+                    解答をチェック
+                </button>
+                <button onclick="resetQuiz()" class="flex-grow bg-gray-400 hover:bg-gray-500 text-white font-bold py-2 px-4 rounded-lg transition duration-200 shadow-md">
+                    リセット
+                </button>
+            </div>
+            <div id="quiz-result" class="mt-4 p-4 rounded-lg bg-[#EBD7CC] text-[#6E6866] font-semibold hidden">
+                <!-- 結果はここに表示される -->
+            </div>
+        </section>
+        <!-- /理解度チェックセクション -->
+
+        <!-- 関西弁解説セクション (新規追加) -->
+        <section class="mt-12 mb-8 p-6 bg-[#EFEFEF] rounded-xl shadow-lg border-t-4 border-[#CF9E95]">
+            <h2 class="text-2xl font-bold text-[#990000] mb-4 text-center">🎤 関西弁で学ぶ戦後政治の流れ</h2>
+            <p class="text-base text-[#6E6866] mb-6 border-b pb-3 border-gray-300">おう、兄ちゃん。ええとこ来たな。この資料に書いてある戦後の政治ちゅうんは、要するに**誰が、どんな時代に、どんなルールと方向性を決めたか**、そこが一番大事なポイントやで。しっかり見ていきや。</p>
+
+            <!-- 1. 吉田茂内閣 -->
+            <div class="mb-6 p-4 rounded-lg bg-[#EBD7CC] border border-[#CF9E95]/50">
+                <h3 class="text-xl font-extrabold text-[#6E6866] mb-2 border-b-2 border-dashed border-[#CF9E95] pb-1">1. 吉田茂内閣 - 独立後の基礎固め</h3>
+                <p class="text-sm text-gray-700 mb-2">独立したばっかりのこの時期は、まだ国内が安定せんとゴタゴタしとったんや。</p>
+                <ul class="list-disc list-inside text-sm text-[#6E6866] space-y-1 pl-4">
+                    <li>**治安維持の強化:** 1952年の<span class="text-[#990000] font-extrabold">血のメーデー事件</span>みたいに、社会の騒乱が起きよった。せやから、吉田内閣は<span class="text-[#990000] font-extrabold">破壊活動防止法</span>という法律を作って、体制に逆らう動きをしっかり抑えつける体制を固めたんや。</li>
+                    <li>**安全保障体制の確立:** 1954年にはアメリカと<span class="text-[#990000] font-extrabold">MSA協定</span>を結んで、自衛力の強化と引き換えに援助を受けることになったんや。この流れで<span class="text-[#990000] font-extrabold">自衛隊</span>が発足して、日本の安全保障の骨格が作られたわけや。</li>
+                </ul>
+            </div>
+
+            <!-- 2. 55年体制の誕生 -->
+            <div class="mb-6 p-4 rounded-lg bg-[#EBD7CC] border border-[#CF9E95]/50">
+                <h3 class="text-xl font-extrabold text-[#6E6866] mb-2 border-b-2 border-dashed border-[#CF9E95] pb-1">2. 55年体制の誕生と国際復帰</h3>
+                <p class="text-sm text-gray-700 mb-2">ここが戦後政治のシステムを決めた、一番のターニングポイントやで。</p>
+                <ul class="list-disc list-inside text-sm text-[#6E6866] space-y-1 pl-4">
+                    <li>**保守勢力の大合同:** 日本民主党と自由党をくっつけて<span class="text-[#990000] font-extrabold">自由民主党（自民党）</span>を結成しよったんや。</li>
+                    <li>**一党優位体制の確立:** これで<span class="text-[#990000] font-extrabold">55年体制</span>という、自民党が圧倒的な力を持って政権を握り続ける、長期的な保守優位の時代がガッチリ決まったんやな。</li>
+                    <li>**外交の成果:** 鳩山一郎は、1956年に<span class="text-[#990000] font-extrabold">日ソ共同宣言</span>を調印して、ソ連との国交を回復させた。この外交努力が実って、日本は晴れて<span class="text-[#990000] font-extrabold">国際連合（国連）</span>に加盟できたんや。</li>
+                </ul>
+            </div>
+
+            <!-- 3. 岸と池田の路線変更 -->
+            <div class="mb-6 p-4 rounded-lg bg-[#EBD7CC] border border-[#CF9E95]/50">
+                <h3 class="text-xl font-extrabold text-[#6E6866] mb-2 border-b-2 border-dashed border-[#CF9E95] pb-1">3. 岸と池田の路線変更</h3>
+                <p class="text-sm text-gray-700 mb-2">岸信介はんの時代は、ちょっと国内が荒れたんや。</p>
+                <ul class="list-disc list-inside text-sm text-[#6E6866] space-y-1 pl-4">
+                    <li>**安保条約の改定:** 1960年の<span class="text-[#990000] font-extrabold">新安保条約</span>の改定は、国民の間で激しいデモ（<span class="text-[#990000] font-extrabold">安保闘争</span>）を巻き起こした。</li>
+                    <li>**経済への集中:** 岸が退陣した後、<span class="text-[#990000] font-extrabold">池田勇人</span>は「寛容と忍耐」を掲げて、政治の対立を避けて<span class="text-[#990000] font-extrabold">経済成長</span>に全力を注いだんや。</li>
+                </ul>
+            </div>
+
+            <!-- 4. 佐藤栄作の長期政権 -->
+            <div class="mb-6 p-4 rounded-lg bg-[#EBD7CC] border border-[#CF9E95]/50">
+                <h3 class="text-xl font-extrabold text-[#6E6866] mb-2 border-b-2 border-dashed border-[#CF9E95] pb-1">4. 佐藤栄作の長期政権（外交成果）</h3>
+                <p class="text-sm text-gray-700 mb-2">長期政権になった<span class="text-[#990000] font-extrabold">佐藤栄作</span>は、外交面で大きな成果を残しとるで。</p>
+                <ul class="list-disc list-inside text-sm text-[#6E6866] space-y-1 pl-4">
+                    <li>**日韓の国交正常化:** 1965年の<span class="text-[#990000] font-extrabold">日韓基本条約</span>で、韓国との国交を正常化したんや。</li>
+                    <li>**核政策の方針:** <span class="text-[#990000] font-extrabold">非核三原則</span>を表明し、日本の核政策の基本方針を示したんやな。</li>
+                    <li>**領土返還の実現:** そして、最大の成果は1972年の<span class="text-[#990000] font-extrabold">沖縄返還</span>や。アメリカとの交渉の末、沖縄が日本に返ってきた。長年の懸案やった領土問題にケリをつけた、歴史的な出来事やったわけや。</li>
+                </ul>
+            </div>
+
+            <p class="text-base text-[#6E6866] font-bold mt-6 text-center">
+                わかったか？この流れを追えば、戦後の日本の形がどう作られてきたか、しっかり見えてくるはずや。
+            </p>
+        </section>
+        <!-- /関西弁解説セクション -->
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 py-4 text-gray-500 text-sm">
+            &copy; 2025 戦後日本の政治史概要
+        </footer>
+    </div>
+
+    <script>
+        // 問題データ
+        const quizData = [
+            {
+                question: "治安対策として、1952年に（A）法が制定され、また1954年には（B）協定が締結され（C）が発足した。",
+                blanks: [
+                    { id: "q1a", label: "(A) 1952年制定の法律", answers: ["破壊活動防止法", "破防法", "破壊活動防止"] },
+                    { id: "q1b", label: "(B) 1954年締結の協定", answers: ["MSA協定", "MSA"] },
+                    { id: "q1c", label: "(C) 1954年発足の組織", answers: ["自衛隊"] }
+                ],
+                explanation: "吉田内閣は、血のメーデー事件などを背景に**破壊活動防止法**を制定しました。また、再軍備のため**MSA協定**に基づき**自衛隊**が発足しました。"
+            },
+            {
+                question: "1955年、保守政党が合同して（A）が結成され、（B）体制が確立しました。そして1956年には（C）共同宣言の調印により国交正常化が実現しました。",
+                blanks: [
+                    { id: "q2a", label: "(A) 1955年結成の政党", answers: ["自由民主党", "自民党"] },
+                    { id: "q2b", label: "(B) 確立した体制", answers: ["55年体制"] },
+                    { id: "q2c", label: "(C) 1956年の宣言", answers: ["日ソ共同宣言", "日ソ"] }
+                ],
+                explanation: "日本社会党再統一に対抗し、保守政党が合同して**自由民主党**が結成され、**55年体制**が確立しました。鳩山内閣は**日ソ共同宣言**を調印し国交を正常化しました。"
+            },
+            {
+                question: "1960年、岸内閣は（A）を調印しましたが、国内で激しい（B）闘争が発生しました。また、佐藤内閣は核政策として（C）を掲げました。",
+                blanks: [
+                    { id: "q3a", label: "(A) 1960年調印の条約", answers: ["新安保条約", "日米相互協力及び安全保障条約"] },
+                    { id: "q3b", label: "(B) 発生した闘争", answers: ["安保闘争", "安保"] },
+                    { id: "q3c", label: "(C) 核政策の原則", answers: ["非核三原則"] }
+                ],
+                explanation: "**新安保条約**調印に対し**安保闘争**が激化しました。佐藤内閣は「持たず、つくらず、持ち込ませず」の**非核三原則**を掲げました。"
+            },
+            {
+                question: "佐藤内閣は1965年に（A）基本条約を締結し、1972年に（B）返還を実現しました。",
+                blanks: [
+                    { id: "q4a", label: "(A) 1965年締結の条約", answers: ["日韓基本条約", "日韓"] },
+                    { id: "q4b", label: "(B) 1972年に実現した返還", answers: ["沖縄返還", "沖縄"] }
+                ],
+                explanation: "佐藤内閣は1965年に**日韓基本条約**を締結し、韓国との国交を正常化。長期政権の間に1972年**沖縄返還**を実現しました。"
+            }
+        ];
+
+        // クイズをHTMLにレンダリングする関数
+        function renderQuiz() {
+            const quizList = document.getElementById('quiz-list');
+            quizList.innerHTML = ''; // 一度クリア
+
+            quizData.forEach((quiz, index) => {
+                let questionHTML = `<p class="text-base text-[#6E6866] font-semibold mb-3">問${index + 1}: ${quiz.question}</p>`;
+                
+                let blanksHTML = quiz.blanks.map(blank => `
+                    <div class="mb-3 ml-4">
+                        <label for="${blank.id}" class="text-sm text-gray-600 block mb-1">${blank.label}</label>
+                        <input type="text" id="${blank.id}" class="quiz-input bg-[#EBD7CC] focus:ring-1 focus:ring-[#CF9E95]" placeholder="解答を入力">
+                        <div id="result-${blank.id}" class="text-sm mt-1 font-bold"></div>
+                    </div>
+                `).join('');
+
+                quizList.innerHTML += `
+                    <div class="p-4 rounded-xl bg-[#EBD7CC] shadow-inner border border-[#CF9E95]/50">
+                        ${questionHTML}
+                        ${blanksHTML}
+                        <div id="explanation-${index}" class="text-sm mt-4 p-2 rounded hidden bg-[#CF9E95]/30 text-[#6E6866]">
+                            <span class="font-extrabold">解説:</span> ${quiz.explanation}
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // 解答をチェックする関数
+        function checkAnswers() {
+            let correctCount = 0;
+            let totalCount = 0;
+
+            quizData.forEach((quiz, index) => {
+                let allCorrectForQuestion = true;
+                
+                quiz.blanks.forEach(blank => {
+                    const inputElement = document.getElementById(blank.id);
+                    const resultElement = document.getElementById(`result-${blank.id}`);
+                    // 全角・半角の差を吸収するため、入力値をトリムし、小文字にして比較
+                    const userAnswer = inputElement.value.trim().toLowerCase().replace(/（|）|\(|\)/g, '');
+                    
+                    // 許可された正解リスト
+                    const isCorrect = blank.answers.some(ans => ans.toLowerCase().replace(/（|）|\(|\)/g, '') === userAnswer);
+
+                    resultElement.classList.remove('text-green-600', 'text-[#990000]');
+                    
+                    if (isCorrect) {
+                        resultElement.textContent = '✅ 正解!';
+                        resultElement.classList.add('text-green-600');
+                        correctCount++;
+                    } else {
+                        // 答えの候補を一つ表示
+                        resultElement.textContent = `❌ 不正解: 正解の例は「${blank.answers[0]}」です。`;
+                        resultElement.classList.add('text-[#990000]');
+                        allCorrectForQuestion = false;
+                    }
+                    totalCount++;
+                });
+
+                // 問題全体の解説表示
+                const explanationElement = document.getElementById(`explanation-${index}`);
+                if (explanationElement) {
+                    explanationElement.classList.remove('hidden');
+                }
+            });
+
+            // 全体の結果表示
+            const resultDiv = document.getElementById('quiz-result');
+            resultDiv.classList.remove('hidden');
+            const percentage = (correctCount / totalCount) * 100;
+            resultDiv.innerHTML = `
+                <p class="text-lg font-extrabold text-[#6E6866]">
+                    結果: ${totalCount}問中 ${correctCount}問正解 (${percentage.toFixed(0)}%)
+                </p>
+                <p class="mt-2 text-base">
+                    ${percentage === 100 ? '🎉 完璧です！よく理解できています！' : 
+                      percentage >= 75 ? '👍 概ね良好です。不正解だった箇所を見直してみましょう。' : 
+                      '🤔 もう一度概要とタイムラインを確認して、再挑戦してみましょう。'}
+                </p>
+            `;
+
+            // 結果セクションまでスクロール
+            document.getElementById('quiz-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // クイズをリセットする関数
+        function resetQuiz() {
+            const resultDiv = document.getElementById('quiz-result');
+            resultDiv.classList.add('hidden');
+            resultDiv.innerHTML = '';
+            
+            // 入力フィールドと結果をクリア
+            quizData.forEach((quiz, index) => {
+                quiz.blanks.forEach(blank => {
+                    const inputElement = document.getElementById(blank.id);
+                    const resultElement = document.getElementById(`result-${blank.id}`);
+                    if (inputElement) inputElement.value = '';
+                    if (resultElement) resultElement.textContent = '';
+                    resultElement.classList.remove('text-green-600', 'text-[#990000]');
+                });
+                const explanationElement = document.getElementById(`explanation-${index}`);
+                if (explanationElement) {
+                    explanationElement.classList.add('hidden');
+                }
+            });
+        }
+
+        // ページロード時にクイズを生成
+        window.onload = function() {
+            renderQuiz();
+        };
+
+    </script>
+</body>
+</html>
